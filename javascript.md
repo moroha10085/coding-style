@@ -1,7 +1,7 @@
 # JavaScript / TypeScript の規約
 
 ## 変数は const
-変数は const で書く。let が要りそうになったときの考え方は、SKILL.md の「兆候」にある。
+変数は const で書く。let が要りそうになったときの考え方は、pillar-code-owner.md の「兆候」にある。
 
 ## this のプロパティを別名に取らない
 `const foo = this.foo;` のように取り出さず、`this.foo` をそのまま使う。ローカル変数だと、this.foo と同じものなのか加工したものなのかを読み取るために、コード全体を読む必要がある。
