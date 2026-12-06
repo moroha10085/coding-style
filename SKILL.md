@@ -12,8 +12,8 @@ disable-model-invocation: false
 
 このスキルを読んだら、すべての柱のファイルも読む。
 
-- [柱1：コードに責任を持つユーザーのために](pillar-code-owner.md)：Claude が書き、ユーザーが責任を持つ。ユーザーが必要な部分だけ読んで確かめられるコードにする。
-- [柱2：成果物を使う人のために](pillar-product-users.md)：成果物を使う人に、何が起きて何をすればよいかを正しく伝える。
+- [柱1：コードに責任を持つユーザーのために](pillar-code-owner.md)
+- [柱2：成果物を使う人のために](pillar-product-users.md)
 
 ## 規約
 
